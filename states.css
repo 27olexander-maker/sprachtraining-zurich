@@ -1,0 +1,43 @@
+/* 11 / 12 states · A2-002 v2.1 */
+.ok-wrap{max-width:600px;margin:0 auto;padding-top:40px;padding-bottom:60px}
+.okmark{width:64px;height:64px;border-radius:50%;background:#218B55;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(76,195,138,.16)}
+.okh{font-size:32px;line-height:1.12;margin-top:22px}
+.okp{font:600 18px/1.45 Manrope;color:var(--t);margin-top:12px}
+.tg{margin-top:28px;padding:20px;border-radius:20px;background:var(--card);border:1px solid rgba(95,180,255,.35);box-shadow:0 0 30px rgba(95,180,255,.1)}
+.tg h2{font-size:21px;line-height:1.25}
+.tg>p{color:var(--t2);font-size:15.5px;margin-top:8px}
+.tgbtn{background:#1A73AE;color:#fff;margin-top:16px}
+.tgnote{font-size:13.5px!important;line-height:1.45;color:var(--t2);margin-top:10px!important}
+.next{list-style:none;margin-top:28px;counter-reset:n}
+.next li{display:grid;grid-template-columns:36px 1fr;padding:13px 0;border-top:1px solid var(--line)}
+.next li:before{counter-increment:n;content:counter(n);font:800 15px Manrope;color:var(--y)}
+.next b{display:block;font:700 16px Manrope;color:#fff}
+.next span{font-size:14.5px;color:var(--t2)}
+.next li>b,.next li>span{grid-column:2}
+.back{color:var(--glow);font-size:15px}
+/* form feedback */
+.errsum{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(255,180,171,.1);border:1.5px solid #FFB4AB;font-size:15px;color:#fff}
+.errsum b{display:block;font:800 16px Manrope;color:#FFB4AB;margin-bottom:4px}
+.errsum a{color:#FFB4AB}
+.inp.bad,.opts.bad .opt span,.pair.bad{border-color:#FFB4AB!important}
+.emsg{display:flex;gap:6px;align-items:flex-start;font:600 14px/1.4 Inter;color:#FFB4AB;margin-top:7px}
+.emsg:before{content:"!";flex:none;width:18px;height:18px;border-radius:50%;background:#FFB4AB;color:#07182D;font:800 12px/18px Manrope;text-align:center}
+.btn[aria-disabled=true]{background:#C9A92E;cursor:progress}
+.spin{width:18px;height:18px;border-radius:50%;border:3px solid rgba(7,24,45,.3);border-top-color:#07182D}
+.banner{margin-top:18px;padding:14px 16px;border-radius:14px;border:1.5px solid;font-size:15px;line-height:1.45}
+.banner b{display:block;font:800 16px Manrope;margin-bottom:3px}
+.banner.srv{border-color:#FFB4AB;background:rgba(255,180,171,.08);color:#fff}.banner.srv b{color:#FFB4AB}
+.banner.off{border-color:#C1CDDC;background:rgba(193,205,220,.08);color:#fff}
+/* telegram chat mock */
+.chat{background:#0E1621;border-radius:20px;padding:0 0 16px;overflow:hidden;border:1px solid #233142}
+.chat .bar2{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#17212B;color:#fff;font:700 15px Inter}
+.chat .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,#1d5fae,#0b2f5c);display:grid;place-items:center;font:800 9px Manrope}
+.chat .bar2 small{display:block;font:400 12px Inter;color:#7f93ab}
+.msg{max-width:84%;margin:12px 14px 0;padding:10px 12px;border-radius:14px;font:400 15px/1.45 Inter;color:#fff}
+.msg.me{margin-left:auto;background:#2B5278;border-bottom-right-radius:4px}
+.msg.bot{background:#182533;border-bottom-left-radius:4px}
+.msg code{font:500 13px ui-monospace,monospace;color:#9fd0ff}
+.okh:focus,.errsum:focus,.banner:focus{outline:none}
+
+/* 12-B is invisible until success.js confirms a server-stored registration */
+body:not(.confirmed) .ok-wrap>*:not(noscript){visibility:hidden}
