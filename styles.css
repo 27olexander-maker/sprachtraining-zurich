@@ -286,3 +286,39 @@ footer nav a{color:var(--t2);display:inline-block;padding:8px 0}
  .scenes3 .sa{height:300px}.scenes3 .sc,.scenes3 .sd{height:190px}
  .s03 .quad{margin-top:40px}
 }
+
+/* hero poster v2.3 (owner sample 18.12.2026) */
+@font-face{font-family:Montserrat;font-weight:700;font-display:block;src:url(fonts/montserrat-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:Montserrat;font-weight:700;font-display:block;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;font-display:block;src:url(fonts/montserrat-cyrillic-800-normal.woff2) format("woff2");unicode-range:U+0400-04FF,U+2116}
+@font-face{font-family:Montserrat;font-weight:800;font-display:block;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+.poster{padding:0!important;margin:0;position:relative;background:#0b2f7a url(assets/hero-poster-blur.webp) center/cover}
+.pz{position:relative;container-type:inline-size;width:100%;aspect-ratio:941/1672;margin:0 auto;overflow:hidden}
+.pz .pbg,.pz .pbg img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pz .pt{position:absolute;margin:0;white-space:nowrap;line-height:1;letter-spacing:0;font-style:normal}
+.pz h1{margin:0;font-size:inherit}.pz .y{color:#f9db05}
+.pz .pbtn{position:absolute;left:3.40cqw;top:142.30cqw;width:93.30cqw;height:10.40cqw;border-radius:6cqw;display:block;text-decoration:none;z-index:2}
+.pz .pbtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#p-uagz{left:7.4085cqw;top:2.7408cqw;font-size:7.3556cqw;font-family:Montserrat,sans-serif;font-weight:800;color:#fff}
+#p-org1{left:37.9398cqw;top:2.6846cqw;font-size:3.1350cqw;font-family:Inter,sans-serif;font-weight:600;color:#fff}
+#p-org2{left:37.8595cqw;top:6.5236cqw;font-size:3.1350cqw;font-family:Inter,sans-serif;font-weight:600;color:#fff}
+#p-pill{left:19.2237cqw;top:16.6732cqw;font-size:4.5979cqw;font-family:Inter,sans-serif;font-weight:700;color:#0a0a0a}
+#p-h1a{left:7.0121cqw;top:25.7130cqw;font-size:10.1774cqw;font-family:Montserrat,sans-serif;font-weight:800;color:#fff}
+#p-h1b{left:6.9126cqw;top:36.5969cqw;font-size:11.5720cqw;font-family:Montserrat,sans-serif;font-weight:800;color:#fff}
+#p-s1{left:6.8954cqw;top:52.1704cqw;font-size:4.0102cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-s2{left:6.8954cqw;top:57.0057cqw;font-size:4.0102cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-s3{left:6.8954cqw;top:61.8410cqw;font-size:4.0102cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-s4{left:6.8954cqw;top:66.6763cqw;font-size:4.0102cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v1a{left:25.1161cqw;top:97.5165cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v1b{left:25.1161cqw;top:101.8787cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v2a{left:25.6111cqw;top:113.5540cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v2b{left:25.6111cqw;top:117.9162cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v3a{left:25.5102cqw;top:129.0686cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-v3b{left:25.5102cqw;top:133.3462cqw;font-size:4.1016cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fff}
+#p-btn{left:7.8648cqw;top:144.5015cqw;font-size:4.5307cqw;font-family:Inter,sans-serif;font-weight:700;color:#0a0a0a}
+#p-f1{left:25.1602cqw;top:153.9762cqw;font-size:4.4148cqw;font-family:Inter,sans-serif;font-weight:700;color:#fff}
+#p-f2a{left:24.9631cqw;top:160.5137cqw;font-size:4.0990cqw;font-family:Inter,sans-serif;font-weight:700;color:#fff}
+#p-f2b{left:44.1831cqw;top:160.4002cqw;font-size:4.1772cqw;font-family:Inter,sans-serif;font-weight:700;color:#fff}
+#p-f3{left:13.1088cqw;top:166.4221cqw;font-size:5.1586cqw;font-family:Montserrat,sans-serif;font-weight:700;color:#fadc04}
+@media (min-width:768px){.pz{width:min(100%,calc(100vh*941/1672))}}
+.sticky{transition:opacity .2s,transform .2s}body:not(.past) .sticky{opacity:0;transform:translateY(140%);pointer-events:none}

@@ -9,28 +9,28 @@
 <body>
 <script src="render.js"></script>
 <a class="sr" href="#reg">Перейти до форми запису</a>
-<header class="top">
- <a class="brand" href="#top" aria-label="UAGZ — на початок сторінки"><span class="mark" aria-hidden="true">UAGZ</span><span class="org">Український інтеграційний гемайншафт-центр Цюріх</span></a>
- <a class="mini" href="#reg">Приєднатися</a>
-</header>
 
 <main id="top">
-<!-- 01 HERO -->
-<section class="hero" style="padding:0" aria-labelledby="h1">
- <div class="photo"><picture>
-  <source media="(min-width:1024px)" type="image/avif" srcset="assets/hero-zurich.avif"><source media="(min-width:1024px)" type="image/webp" srcset="assets/hero-zurich.webp">
-  <source type="image/avif" srcset="assets/hero-people.avif"><img src="assets/hero-people.webp" width="1024" height="396" alt="Учасниці й учасники сміються в живій розмові на тлі вечірнього Цюріха" fetchpriority="high"></picture></div>
- <figure class="skycard" aria-hidden="true"><picture><source type="image/avif" srcset="assets/hero-sky.avif"><img src="assets/hero-sky.webp" width="404" height="340" alt=""></picture></figure>
- <figure class="crowd"><picture><source type="image/avif" srcset="assets/hero-people.avif"><img src="assets/hero-people.webp" width="1024" height="396" loading="lazy" alt="Учасниці й учасники сміються в живій розмові"></picture></figure>
- <div class="txt">
-  <p class="live">Відкрито попередній запис</p>
-  <h1 id="h1">Sprachtraining Zürich</h1>
-  <p class="value">Практична німецька для життя, роботи та впевненого спілкування у Швейцарії — для тих, хто вивчає мову від A1 до B2.</p>
-  <div class="facts"><span class="fact free">Участь безкоштовна</span><span class="fact">Старт — січень 2027</span><span class="fact">Вечори, 18:00–20:00</span></div>
-  <a class="btn" href="#reg">Приєднатися до списку очікування</a>
-  <p class="micro">1 хвилина · без оплати · місце підтверджуємо окремо</p>
- </div>
-</section>
+<!-- 01 HERO · poster v2.3 -->
+<section class="poster" aria-labelledby="h1"><div class="pz">
+ <picture class="pbg"><img src="assets/hero-poster.webp" width="941" height="1672" alt="Зимовий Цюрих: Гросмюнстер і набережна Ліммату" fetchpriority="high"></picture>
+ <p class="pt" id="p-uagz" aria-label="UAGZ — Ukrainisches Integrations- und Gemeinschaftszentrum Zürich">UAGZ</p>
+ <p class="pt" id="p-org1" aria-hidden="true">Ukrainisches Integrations- und</p>
+ <p class="pt" id="p-org2" aria-hidden="true">Gemeinschaftszentrum Zürich</p>
+ <p class="pt" id="p-pill">Відкрито попередній запис</p>
+ <h1 id="h1"><span class="pt" id="p-h1a">Sprachtraining</span> <span class="pt" id="p-h1b">Zürich</span></h1>
+ <p><span class="pt" id="p-s1">Практична німецька</span> <span class="pt" id="p-s2">для життя, роботи</span> <span class="pt" id="p-s3">та впевненого спілкування</span> <span class="pt" id="p-s4">у Швейцарії.</span></p>
+ <ul style="margin:0;padding:0;list-style:none">
+  <li><span class="pt" id="p-v1a">Подолання</span> <span class="pt" id="p-v1b">мовного бар’єра</span></li>
+  <li><span class="pt" id="p-v2a">Практика</span> <span class="pt" id="p-v2b">живого спілкування</span></li>
+  <li><span class="pt" id="p-v3a">Соціальна та</span> <span class="pt" id="p-v3b">професійна інтеграція</span></li>
+ </ul>
+ <a class="pbtn" href="#reg" aria-label="Приєднатися до списку учасників"></a>
+ <p class="pt" id="p-btn" aria-hidden="true">Приєднатися до списку учасників</p>
+ <p class="pt" id="p-f1">Вже в січні 2027 року!!!</p>
+ <p><span class="pt" id="p-f2a">Тільки</span><span class="sr"> II </span><span class="pt" id="p-f2b">групи — <span class="y">25</span> чоловік!!!</span></p>
+ <p class="pt" id="p-f3">Встигни зареєструватися!</p>
+</div></section>
 <div class="method" role="list" aria-label="Методика">
  <div role="listitem"><span>01</span>Готуємося вдома.</div>
  <div role="listitem"><span>02</span>Спілкуємося на тренінгу.</div>
@@ -221,4 +221,5 @@
 <a class="btn sticky" href="#reg">Приєднатися до списку очікування</a>
 <script src="config.js"></script>
 <script src="form.js" defer></script>
+<script src="poster.js" defer></script>
 </body></html>
