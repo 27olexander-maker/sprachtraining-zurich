@@ -1,0 +1,21 @@
+name: import-site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify site package
+        run: |
+          curl -fsSL -o /tmp/site.zip "https://drive.usercontent.google.com/download?id=1Z9q-5GhIIHPRLIE1NHb__3oRHFhF51ws&export=download&confirm=t"
+          echo "409d2f3116eddc188d70459702625da83a57327e05fe61c1a2259320f47f23f1  /tmp/site.zip" | sha256sum -c
+          unzip -o /tmp/site.zip -d .
+      - name: Commit
+        run: |
+          git config user.name "27olexander-maker"
+          git config user.email "27olexander-maker@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish Sprachtraining Zürich landing v2.4 (trainings, live training, hero fx)"
+          git push
